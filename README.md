@@ -11,7 +11,7 @@ BoulangerieElite provides an essential tool for high-end bakeries to reach a sop
 
 ## Technical Specifications
 
-BoulangerieElite implements standard frontend practices for high-performance static delivery:
+BoulangerieElite implements standard frontend practices for static delivery:
 * Fluid Layouts: Fully responsive design that maintains its premium feel on all screen sizes.
 * Performance Centric: Minimal external dependencies to ensure rapid TTFB (Time to First Byte) and LCP.
 * Semantic Markup: Built with clean HTML5 for improved SEO and accessibility.
