@@ -1,203 +1,312 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Family Bakery | Fresh bread, bagels and cookies (demo)</title>
-    <link rel="icon" href="bakery-light-1.png" />
-    <meta name="description" content="Family Bakery is a demo landing page for a neighbourhood bakery: breads, bagels and cookies." />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <header class="home-page">
-      <nav>
-        <div class="logo">
-          <img src="bakery-light-1.png" alt="logo" />
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مخبز العائلة | خبز طازج كل صباح في الرياض</title>
+<meta name="description" content="مخبز العائلة: خبز ساوردو وحبوب كاملة ومعجنات تُخبز كل صباح في حي الياسمين بالرياض. اطلب على واتساب ويوصلك قبل ٩ صباحًا.">
+<meta property="og:title" content="مخبز العائلة | خبز طازج كل صباح">
+<meta property="og:description" content="عجينة تُخمّر ١٨ ساعة، دقيق محلي، ولا مواد حافظة. توصيل داخل الرياض.">
+<meta property="og:image" content="img/hero-bread.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b4552a'/%3E%3Cpath d='M8 20c0-5 3.6-9 8-9s8 4 8 9z' fill='%23f7ecdd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#menu">تجاوز إلى المنيو</a>
+
+<header class="site-head" id="top">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="مخبز العائلة، الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40" fill="none"><path d="M6 26c0-7 6-13 14-13s14 6 14 13z" fill="#b4552a"/><path d="M12 21c2-4 5-6 8-6s6 2 8 6" stroke="#f7ecdd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 28h28" stroke="#b4552a" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>مخبز العائلة</strong>
+        <small>Family Bakery</small>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#menu">المنيو</a>
+      <a href="#story">قصتنا</a>
+      <a href="#cakes">المناسبات</a>
+      <a href="#visit">الزيارة</a>
+      <a href="#order">اطلب</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-wa btn-sm" href="https://wa.me/966500000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AE%D8%A8%D8%B2" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a12 12 0 0 1-5.9-5.2c-.5-.9-.8-1.7-.6-2.4.1-.5.6-1.1 1-1.3.3-.2.8-.1 1 .1l.9 1.6c.1.3 0 .5-.2.7l-.4.5c-.1.2-.2.4 0 .7.5.8 1.4 1.7 2.4 2.2.3.1.5.1.7-.1l.6-.6c.2-.2.4-.2.7-.1l1.6.8c.2.1.3.6.2.9Z"/></svg>
+        واتساب
+      </a>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">حي الياسمين، الرياض</p>
+        <h1>خبز يطلع من الفرن<br><em>قبل ما تصحى</em></h1>
+        <p class="lede">عجينة تُخمّر ١٨ ساعة، دقيق محلي، وبدون مواد حافظة. نبدأ العجن ٤ الفجر، وتلاقي الخبز على الرف الساعة ٦.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#menu">شوف المنيو والأسعار</a>
+          <a class="btn btn-ghost" href="#order">اطلب توصيل</a>
         </div>
-        <div class="links">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#we-are">About</a></li>
-            <li><a href="#our-baking">Our Offer</a></li>
-            <li><a href="#our-baking">Gallery</a></li>
-            <li><a href="#location">Location</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <section class="family">
-        <p>Welcome to</p>
-        <h1>Family Bakery</h1>
-        <p>
-          Fresh bread, bagels and cookies, baked every morning.
-        </p>
-        <a href="#we-are"><button class="special">Learn More</button></a>
-        <a href="#contact"><button>Contact Us</button></a>
-        <br />
-        <a href="#we-are"><button class="rounded">o</button></a>
-      </section>
-    </header>
-    <main>
-      <section class="about" id="we-are">
-        <div class="about-img">
-          <img src="alexandru-stavrica.jpg" alt="nutella crepe" />
-        </div>
-        <div class="about-txt">
-          <h2>Who we are?</h2>
-          <p>
-            Family Bakery is a small neighbourhood bakery. We bake bread, bagels and cookies in small batches every morning, using simple ingredients and recipes that have stayed the same.
-          </p>
-          <div class="icons-txt">
-            <div class="icon-item">
-            <img src="leaf.png" alt="leaf icon" />
-            <p>We care about the environment.</p>
-          </div>
-          <div class="icon-item">
-            <img src="people.png" alt="people icon" />
-            <p>Baked fresh every morning.</p>
-          </div>
-          <div class="icon-item">
-            <img src="heart.png" alt="heart icon" />
-            <p>Made for sharing.</p>
-          </div>
-          <div class="icon-item">
-            <img src="check.png" alt="check icon" />
-            <p>Simple, honest ingredients.</p>
-          </div>
-          </div>
-        </div>
-      </section>
-      <section class="location-container" id="location">
-        <div class="our-location">
-          <div class="our-location-txt">
-            <h2>Our Location</h2>
-            <p>
-              Come by the shop for a warm loaf, a bagel or a cookie. Walk-ins are always welcome.
-            </p>
-            <p>
-              Opening hours are listed at the bottom of this page.
-            </p>
-          </div>
-          <div class="our-location-img">
-            <img src="full-2.jpg" alt="shop" />
-          </div>
-        </div>
-      </section>
-      <section class="our-baking" id="our-baking">
-        <div class="baking-txt">
-          <h3>Our Baking</h3>
-          <p>
-            Three things we bake every day, made the same careful way.
-          </p>
-        </div>
-        <div class="baking-images">
-          <div class="Superior-Breads">
-            <img src="ben-garratt.jpg" alt="bread" />
-            <h4>Superior Breads</h4>
-            <p>
-              Crusty on the outside and soft inside, baked fresh each morning.
-            </p>
-          </div>
-          <div class="Bagels">
-            <img src="stas-ovsky.jpg" alt="cake" />
-            <h4>Bagels</h4>
-            <p>
-              Boiled, then baked until golden. Plain, sesame or poppy seed.
-            </p>
-          </div>
-          <div class="Cookies">
-            <img src="clem-onojeghuo.jpg" alt="cookies" />
-            <h4>Cookies</h4>
-            <p>
-              Chewy, buttery cookies baked in small batches all day.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section class="contact-information" id="contact">
-        <div class="information-w">
-          <div class="information-txt">
-            <h2>Contact Information</h2>
-            <p class="information-txt-p">
-              Questions or a special order? Send us a message and we will get back to you.
-            </p>
-            <p class="information-txt-p">Our contact details:</p>
-            <div class="contact-item">
-              <img src="email.png" alt="email icon" />
-              <p class="pt">hello@familybakery.example</p>
-            </div>
-          </div>
-          <div class="information-img">
-            <img src="contact-details-map.png" alt="Sample map" />
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <div class="footer">
-        <div class="footer-w">
-          <div class="footer-about">
-            <h4>About us</h4>
-            <p>
-              A neighbourhood bakery making bread, bagels and cookies by hand.
-            </p>
-            <p>Demo project: a fictional bakery.</p>
-          </div>
-          <div class="Why-we-are-special">
-            <ul>
-              <li>Our family recipes.</li>
-              <li>We care about the environment.</li>
-              <li>Baked fresh every morning.</li>
-              <li>Made for sharing.</li>
-              <li>Simple, honest ingredients.</li>
-            </ul>
-          </div>
-          <div class="Opening-Hours">
-            <ul>
-              <li>Monday 10AM - 9PM</li>
-              <li>Tuesday 10AM - 9PM</li>
-              <li>Wednesday 10AM - 9PM</li>
-              <li>Thursday 10AM - 10PM</li>
-              <li>Friday 10AM - 10PM</li>
-              <li>Weekends 10AM - 11PM</li>
-            </ul>
-          </div>
-          
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <img class="last-logo" src="bakery-light-1.png" alt="Bakery logo" />
-        <p>Demo project. Fictional bakery, sample content.</p>
-        <ul>
-          <li>
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
-              ><img src="facebook.png" alt="Facebook logo"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer"
-              ><img src="google.png" alt="Google logo"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/hp" target="_blank" rel="noopener noreferrer"
-              ><img src="linkedin.png" alt="LinkedIn logo"
-            /></a>
-          </li>
-          <li>
-            <a href="https://twitter.com/?lang=en" target="_blank" rel="noopener noreferrer"
-              ><img src="twitter.png" alt="Twitter logo"
-            /></a>
-          </li>
+        <ul class="hero-facts">
+          <li><strong>٦ ص</strong><span>أول خبز طازج</span></li>
+          <li><strong>١٨ ساعة</strong><span>تخمير العجينة</span></li>
+          <li><strong>قبل ٩ ص</strong><span>توصيل داخل الرياض</span></li>
         </ul>
       </div>
-    </footer>
-  </body>
+      <div class="hero-media">
+        <img src="img/hero-bread.jpg" width="960" height="606" alt="أرغفة خبز ساوردو طازجة على طاولة خشبية" fetchpriority="high">
+        <div class="hero-badge">
+          <span>طازج اليوم</span>
+          <strong>خبز الساوردو</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="ما يميّز المخبز">
+    <div class="wrap strip-inner">
+      <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 18h16M6 18V9a6 6 0 0 1 12 0v9"/><path d="M9 12h6"/></svg><span>يُخبز كل يوم، ما يُخزَّن</span></div>
+      <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h13l3 4h2M3 12V7h10"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>توصيل داخل الرياض قبل ٩ صباحًا</span></div>
+      <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg><span>طلبات المناسبات قبل ٤٨ ساعة</span></div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">المنيو</p>
+        <h2>اللي على الرف كل يوم</h2>
+        <p class="sec-sub">الأسعار بالريال السعودي وتشمل الضريبة. الكميات محدودة، والطلب قبل ١٠ مساء يوصلك بكرة الصبح.</p>
+      </header>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="img/sourdough.jpg" width="640" height="480" alt="رغيف ساوردو مقطّع على لوح خشبي" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-line"><h3>خبز الساوردو</h3><span class="price">١٨ ر.س</span></div>
+            <p>٩٠٠ غرام، قشرة مقرمشة وقلب طري. يبقى طازج ٣ أيام في كيس ورقي.</p>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img src="img/croissant.jpg" width="640" height="480" alt="كرواسون بالزبدة على طبق" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-line"><h3>كرواسون بالزبدة</h3><span class="price">٩ ر.س</span></div>
+            <p>زبدة حقيقية، ٢٧ طبقة، يُخبز على دفعتين: ٦ ص و٣ م.</p>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img src="img/dough.jpg" width="640" height="480" alt="دقيق وزبدة على طاولة العجن" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-line"><h3>خبز الحبوب الكاملة</h3><span class="price">١٤ ر.س</span></div>
+            <p>دقيق بر محلي مع بذور الكتان والسمسم. خيار العائلة اليومي.</p>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img src="img/pastry-plate.jpg" width="640" height="480" alt="تشكيلة معجنات الصباح" loading="lazy">
+          <div class="menu-body">
+            <div class="menu-line"><h3>تشكيلة معجنات الصباح</h3><span class="price">٣٢ ر.س</span></div>
+            <p>٦ حبات مختارة: كرواسون، بافلز، ولفة قرفة. مثالية لاجتماع الصبح.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="price-list">
+        <h3>وباقي الرف</h3>
+        <ul>
+          <li><span>خبز الصمّون الفرنسي (٣ حبات)</span><b>١٢ ر.س</b></li>
+          <li><span>لفة القرفة</span><b>١١ ر.س</b></li>
+          <li><span>خبز الشعير</span><b>١٦ ر.س</b></li>
+          <li><span>فوكاتشيا بالزيتون</span><b>٢٢ ر.س</b></li>
+          <li><span>كيكة العسل والجوز (٨ قطع)</span><b>٦٥ ر.س</b></li>
+          <li><span>علبة معجنات هدية (١٢ حبة)</span><b>٧٥ ر.س</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-media">
+        <img src="img/bakery-interior.jpg" width="900" height="600" alt="داخل المخبز: رفوف خشبية وخبز طازج" loading="lazy">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">قصتنا</p>
+        <h2>فرن واحد، وثلاث أشخاص</h2>
+        <p>بدأنا بفرن صغير في حي الياسمين، وبعنا أول يوم ٤٠ رغيف. اليوم نبيع ٦٠٠ رغيف في اليوم، لكن الطريقة ما تغيّرت: عجينة تُخمّر ببطء، ملح وماء ودقيق، ولا شيء يحفظها غير البرد.</p>
+        <p>الدقيق من مطحنة في القصيم، والزبدة من مزرعة محلية، والخبز اللي ما ينباع آخره اليوم يروح لجمعية خيرية في الحي.</p>
+        <ul class="checklist">
+          <li>بدون محسّنات أو مواد حافظة</li>
+          <li>تخمير بارد ١٨ ساعة</li>
+          <li>خبز اليوم ما يُعاد بيعه بكرة</li>
+        </ul>
+        <a class="link-arrow" href="#order">تعال شوف الفرن بنفسك</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cakes" id="cakes">
+    <div class="wrap cakes-grid">
+      <div class="cakes-copy">
+        <p class="eyebrow">المناسبات</p>
+        <h2>كيك المناسبات على طلبك</h2>
+        <p>أعراس، أعياد ميلاد، وافتتاحيات. نشتغل على التصميم معك على واتساب، ونبعت لك صورة قبل التسليم. الحد الأدنى للطلب ١٥٠ ر.س، ومدة التنفيذ ٤٨ ساعة.</p>
+        <ul class="ticks">
+          <li>نكهات: فانيلا، شوكولاتة، ليمون، تمر وهيل</li>
+          <li>حجم من ٨ إلى ٤٠ شخص</li>
+          <li>كتابة على الكيك مجانًا</li>
+        </ul>
+        <a class="btn btn-primary" href="#order">اطلب كيكة مناسبة</a>
+      </div>
+      <div class="cakes-media">
+        <img src="img/cake.jpg" width="960" height="640" alt="قطعة كيك طبقات بالكريمة" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="صور من المخبز">
+    <div class="wrap">
+      <div class="gallery-grid">
+        <figure><img src="img/storefront.jpg" width="800" height="600" alt="واجهة المخبز من الشارع" loading="lazy"><figcaption>الواجهة على طريق أنس بن مالك</figcaption></figure>
+        <figure><img src="img/baker.jpg" width="800" height="600" alt="خبّاز يجهّز القهوة داخل المخبز" loading="lazy"><figcaption>الفرن مفتوح للزيارة</figcaption></figure>
+        <figure><img src="img/pastries.jpg" width="800" height="600" alt="كرواسون ومربى على طاولة" loading="lazy"><figcaption>فطور الصباح</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="eyebrow">الزيارة</p>
+        <h2>تعال خذ خبزك بنفسك</h2>
+        <dl class="facts">
+          <div><dt>العنوان</dt><dd>الرياض، حي الياسمين، طريق أنس بن مالك، مقابل حديقة الحي</dd></div>
+          <div><dt>الدوام</dt><dd>السبت إلى الخميس: من ٦ صباحًا إلى ١١ مساءً<br>الجمعة: من ١ مساءً إلى ١١ مساءً</dd></div>
+          <div><dt>التوصيل</dt><dd>داخل الرياض، طلبات قبل ١٠ مساء، التوصيل ١٥ ر.س ومجاني فوق ١٢٠ ر.س</dd></div>
+          <div><dt>واتساب</dt><dd><a href="https://wa.me/966500000000" target="_blank" rel="noopener"><bdi dir="ltr">+966 50 000 0000</bdi></a></dd></div>
+        </dl>
+        <a class="link-arrow" href="https://maps.google.com/?q=Al+Yasmin+Riyadh" target="_blank" rel="noopener">افتح الموقع في الخرائط</a>
+      </div>
+      <div class="visit-card">
+        <h3>طلبات الجملة والمقاهي</h3>
+        <p>نورّد للمقاهي والمطاعم الصغيرة في الرياض بعقد شهري وأسعار جملة. اكتب لنا عدد الأرغفة اليومي ونرد عليك بعرض خلال يوم عمل.</p>
+        <a class="btn btn-outline" href="#order">اطلب عرض جملة</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap order-grid">
+      <div class="order-copy">
+        <p class="eyebrow">الطلب</p>
+        <h2>اكتب طلبك، ونجهزه لك</h2>
+        <p>املأ الطلب ويوصلك تأكيد على واتساب خلال ساعة من أوقات الدوام. للطلبات المستعجلة اتصل مباشرة على الرقم.</p>
+        <ul class="order-points">
+          <li>الدفع عند الاستلام أو تحويل</li>
+          <li>تعديل أو إلغاء مجاني قبل ١٢ ساعة من موعد الاستلام</li>
+        </ul>
+      </div>
+      <form class="form" id="order-form" novalidate>
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" required placeholder="مثال: سارة العتيبي">
+          <small class="err" data-err="name"></small>
+        </div>
+        <div class="field">
+          <label for="phone">رقم الجوال</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05XXXXXXXX">
+          <small class="err" data-err="phone"></small>
+        </div>
+        <div class="field">
+          <label for="type">نوع الطلب</label>
+          <select id="type" name="type" required>
+            <option value="">اختر</option>
+            <option>خبز يومي</option>
+            <option>معجنات</option>
+            <option>كيك مناسبة</option>
+            <option>عرض جملة للمقاهي</option>
+          </select>
+          <small class="err" data-err="type"></small>
+        </div>
+        <div class="field">
+          <label for="when">وقت الاستلام</label>
+          <input id="when" name="when" type="text" placeholder="مثال: بكرة الصبح ٧" required>
+          <small class="err" data-err="when"></small>
+        </div>
+        <div class="field field-wide">
+          <label for="details">تفاصيل الطلب</label>
+          <textarea id="details" name="details" rows="3" placeholder="الكميات، النوع، وأي ملاحظات"></textarea>
+        </div>
+        <div class="form-foot field-wide">
+          <button class="btn btn-primary" type="submit">أرسل الطلب</button>
+          <p class="form-note">بالضغط على الإرسال نجهّز رسالة واتساب فيها طلبك، ترسلها بضغطة واحدة.</p>
+        </div>
+        <div class="form-ok field-wide" id="form-ok" role="status" hidden>
+          <strong>جاهز للإرسال</strong>
+          <p>فتحنا واتساب برسالة فيها طلبك. إذا ما فتح، اضغط الزر:</p>
+          <a class="btn btn-wa" id="wa-send" href="#" target="_blank" rel="noopener">افتح واتساب</a>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand brand-foot">
+        <strong>مخبز العائلة</strong>
+        <small>Family Bakery · الرياض</small>
+      </div>
+      <p class="foot-note">موقع تجريبي لعرض التصميم. الأسماء والأسعار وأرقام التواصل للعرض فقط، ولا يوجد متجر فعلي.</p>
+    </div>
+    <div>
+      <h4>المخبز</h4>
+      <ul>
+        <li><a href="#menu">المنيو</a></li>
+        <li><a href="#story">قصتنا</a></li>
+        <li><a href="#cakes">المناسبات</a></li>
+        <li><a href="#visit">الزيارة</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>تواصل</h4>
+      <ul>
+        <li><a href="https://wa.me/966500000000" target="_blank" rel="noopener">واتساب</a></li>
+        <li><a href="mailto:hello@example.com">البريد</a></li>
+        <li><a href="https://maps.google.com/?q=Al+Yasmin+Riyadh" target="_blank" rel="noopener">الموقع</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>عن هذا النموذج</h4>
+      <ul>
+        <li><a href="https://ziadtaham.github.io/ziad-taha-portfolio/" target="_blank" rel="noopener">تصميم وتطوير: زياد طه</a></li>
+        <li><a href="credits.html">مصادر الصور</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 مخبز العائلة — نموذج تجريبي</span>
+    <span>صُنع في الرياض</span>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="#order">اطلب الآن</a>
+  <a class="btn btn-wa" href="https://wa.me/966500000000" target="_blank" rel="noopener">واتساب</a>
+</div>
+
+<script src="script.js"></script>
+</body>
 </html>
-<!-- Family Bakery demo, fictional business -->

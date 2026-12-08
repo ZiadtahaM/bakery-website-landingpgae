@@ -1,34 +1,10 @@
-# BoulangerieElite
+# Family Bakery — demo build
 
-A premium digital platform for artisanal bakeries, designed to showcase traditional craftsmanship through a modern interface. BoulangerieElite focuses on high-fidelity visual presentation and customer engagement.
+Single-page Arabic (RTL) bakery demo for a Riyadh neighbourhood bakery.
 
-## Business Value
+- Stack: plain HTML + CSS + vanilla JS. No build step, no dependencies except Google Fonts.
+- Deploys as-is to GitHub Pages (static, `.nojekyll` not required).
+- Contact form validates client-side and composes a WhatsApp message to the shop number; no backend.
+- Photos: StockSnap.io, CC0. See `credits.html`.
 
-BoulangerieElite provides an essential tool for high-end bakeries to reach a sophisticated audience:
-* Aesthetic Appeal: Designed to mirror the quality of artisanal products, enhancing brand perception.
-* Customer Reach: Direct links to locations, menus, and contact information for seamless user journeys.
-* Reliability: A lightweight, fast-loading site that ensures accessibility even on slower connections.
-
-## Technical Specifications
-
-BoulangerieElite implements standard frontend practices for static delivery:
-* Fluid Layouts: Fully responsive design that maintains its premium feel on all screen sizes.
-* Performance Centric: Minimal external dependencies to ensure rapid TTFB (Time to First Byte) and LCP.
-* Semantic Markup: Built with clean HTML5 for improved SEO and accessibility.
-
-## Stack
-
-* Frontend: HTML5, CSS3, Google Fonts
-
-## Visuals
-
-![BoulangerieElite Preview](Screenshot%202025-08-05%20003946.png)
-
-## Setup
-
-1. Clone the repository.
-2. Open index.html in a web browser.
-
----
-
-Professional digital storefront for elite artisanal businesses.
+Files: `index.html`, `styles.css`, `script.js`, `credits.html`, `img/`.
